@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flask-random-tarpit"
+version = "0.1.0"
+description = "A Flask extension that serves infinite random byte streams to unknown paths and tracks scanner waste stats."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "Flask>=2.2"
+]
+authors = [
+    { name = "Timo Hirsch-Hoffmann" }
+]
+license = { text = "MIT" }
+keywords = ["flask", "tarpit", "scanner", "honeypot", "security", "random-stream"]
+
+[project.urls]
+Homepage = "https://github.com/Timohiho/FlaskRandomTarpit"
+Repository = "https://github.com/Timohiho/FlaskRandomTarpit"
